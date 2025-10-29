@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /> <!--Se utiliza para activar caracteres especiales y acendto-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!--esto permite adaptar a celular y tablet-->
+  <title>Calidad de Software Educativa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Calidad de Software Educativa</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#normas">Normas</a></li>
+        <li><a href="#modelos">Modelos</a></li>
+        <li><a href="#estandares">Estándares</a></li>
+        <li><a href="#codigo">Código</a></li>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#evaluador">Evaluador</a></li>
+        <li><a href="#conclusiones">Conclusiones</a></li>
+        <li><a href="#videos">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>¿Qué es la calidad de software?</h2>
+      <p>La calidad de software se refiere al grado en que un sistema cumple con los requisitos funcionales y no funcionales, asegurando confiabilidad, eficiencia y mantenibilidad.</p>
+    </section>
+
+    <section id="normas">
+      <h2>Normas</h2>
+      <p>Exploramos normas como ISO/IEC 25010, IEEE 730, y otras que definen criterios de calidad.</p>
+    </section>
+
+    <section id="modelos">
+      <h2>Modelos</h2>
+      <p>Modelos como McCall, Boehm y FURPS ayudan a estructurar la evaluación de calidad.</p>
+    </section>
+
+    <section id="estandares">
+      <h2>Estándares</h2>
+      <p>Estándares como CMMI e ISO 9001 guían el proceso de desarrollo y aseguramiento de calidad.</p>
+    </section>
+
+    <section id="codigo">
+      <h2>Código y Programación</h2>
+      <p>Buenas prácticas como modularidad, legibilidad y pruebas unitarias mejoran la calidad del software.</p>
+    </section>
+
+    <section id="pruebas">
+      <h2>Pruebas y Evaluación</h2>
+      <p>Las pruebas unitarias, de integración y aceptación son esenciales para validar el software.</p>
+    </section>
+
+    <section id="evaluador">
+      <h2>Evaluador de Aplicativos</h2>
+      <p>Aquí podrás calificar un aplicativo educativo según cinco métricas clave.</p>
+      
+      <form id="evaluacionForm">
+  <label for="nombreApp">Nombre del aplicativo:</label><br />
+  <input type="text" id="nombreApp" name="nombreApp" required /><br /><br />
+
+  <label>Funcionalidad (0 a 5):</label><br />
+  <input type="number" name="funcionalidad" min="0" max="5" required /><br /><br />
+
+  <label>Usabilidad (0 a 5):</label><br />
+  <input type="number" name="usabilidad" min="0" max="5" required /><br /><br />
+
+  <label>Fiabilidad (0 a 5):</label><br />
+  <input type="number" name="fiabilidad" min="0" max="5" required /><br /><br />
+
+  <label>Mantenibilidad (0 a 5):</label><br />
+  <input type="number" name="mantenibilidad" min="0" max="5" required /><br /><br />
+
+  <label>Eficiencia (0 a 5):</label><br />
+  <input type="number" name="eficiencia" min="0" max="5" required /><br /><br />
+
+  <button type="submit">Calcular evaluación</button>
+</form>
+
+<div id="resultadoEvaluacion" style="margin-top: 20px;"></div>
+
+<h3>Historial de evaluaciones</h3>
+<div id="tablaEvaluaciones"></div>
+
+
+    </section>
+
+    <section id="conclusiones">
+      <h2>Conclusiones y Recomendaciones</h2>
+      <p>Aplicar calidad desde el inicio mejora la experiencia del usuario y reduce costos de mantenimiento.</p>
+    </section>
+
+    <section id="videos">
+      <h2>Videos Explicativos</h2>
+      <p>Videos breves que explican cada componente de la calidad de software.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto ACA - Calidad de Software | Octubre 2025</p>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
